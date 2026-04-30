@@ -18,7 +18,11 @@ import {
   Map,
   Users,
   Briefcase,
-  Twitter
+  Twitter,
+  Shirt,
+  Stethoscope,
+  Baby,
+  Package
 } from 'lucide-react';
 import { FaFacebook, FaInstagram, FaYoutube } from 'react-icons/fa';
 
@@ -87,6 +91,50 @@ export default function App() {
         "Clocks",
         "Watches",
         "Optical instruments"
+      ]
+    },
+    {
+      title: "Fashion & Apparel",
+      icon: <Shirt className="w-8 h-8 text-blue-600" />,
+      image: "https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      items: [
+        "Men's & Women's Clothing",
+        "Shoes & Footwear",
+        "Cases, Bags & Luggage",
+        "Fashion Accessories"
+      ]
+    },
+    {
+      title: "Health & Medical",
+      icon: <Stethoscope className="w-8 h-8 text-blue-600" />,
+      image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      items: [
+        "Medical Devices",
+        "Health Products",
+        "Sports & Recreation Gear",
+        "Personal Care Products"
+      ]
+    },
+    {
+      title: "Toys & Baby Products",
+      icon: <Baby className="w-8 h-8 text-blue-600" />,
+      image: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      items: [
+        "Children's Toys",
+        "Baby & Maternity Products",
+        "Kids' Wear & Shoes",
+        "Educational Materials"
+      ]
+    },
+    {
+      title: "Textiles & Office",
+      icon: <Package className="w-8 h-8 text-blue-600" />,
+      image: "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      items: [
+        "Home Textiles & Bedding",
+        "Textile Raw Materials",
+        "Carpets & Tapestries",
+        "Office & Stationery Supplies"
       ]
     }
   ];
@@ -297,7 +345,7 @@ export default function App() {
             <div className="max-w-2xl">
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Our Premium Sourcing Partners</h2>
               <p className="text-slate-600 text-lg">
-                As a prominent attendee of the <strong>Canton Fair</strong>, we have established direct import channels with top-tier manufacturers across China. This guarantees authentic, factory-direct products at competitive wholesale prices.
+                As a prominent attendee of the <strong>Canton Fair (All Phases)</strong>, we have established direct import channels with top-tier manufacturers across China. This guarantees authentic, factory-direct products at competitive wholesale prices.
               </p>
             </div>
             <div className="mt-6 md:mt-0 px-6 py-2 bg-red-50 text-red-700 border border-red-200 rounded-full font-semibold flex items-center gap-2">
@@ -310,7 +358,11 @@ export default function App() {
               { name: "Guangzhou Power Machinery Co., Ltd.", type: "Machinery & Electrical", city: "Guangzhou" },
               { name: "Zhejiang General Hardware Mfg.", type: "Hardware & Tools", city: "Zhejiang" },
               { name: "Foshan Art Ceramics Group", type: "Home & Ceramics", city: "Foshan" },
-              { name: "Shenzhen Precision Instruments", type: "Optical & Clocks", city: "Shenzhen" }
+              { name: "Shenzhen Precision Instruments", type: "Optical & Clocks", city: "Shenzhen" },
+              { name: "Dongguan Trend Apparel Co., Ltd.", type: "Fashion & Clothing", city: "Dongguan" },
+              { name: "Jiangsu Health Medical Devices", type: "Medical & Health", city: "Jiangsu" },
+              { name: "Shantou Kids Toys Group", type: "Toys & Baby", city: "Shantou" },
+              { name: "Hangzhou Home Textile Mfg.", type: "Home Textiles", city: "Hangzhou" }
             ].map((partner, idx) => (
               <div key={idx} className="bg-white p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col items-start hover:shadow-md transition-shadow">
                 <Briefcase className="w-8 h-8 text-blue-500 mb-4" />
@@ -424,6 +476,10 @@ export default function App() {
                     <option>Hardware & Tools</option>
                     <option>Vehicles & Spare Parts</option>
                     <option>Home & Ceramics</option>
+                    <option>Fashion & Apparel</option>
+                    <option>Health & Medical</option>
+                    <option>Toys & Baby Products</option>
+                    <option>Textiles & Office</option>
                     <option>Other inquiries</option>
                   </select>
                 </div>
