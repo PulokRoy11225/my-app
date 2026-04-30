@@ -86,7 +86,7 @@ export default function App() {
     {
       title: "Precision Instruments",
       icon: <Watch className="w-8 h-8 text-blue-600" />,
-      image: "https://images.unsplash.com/photo-1508057198894-247b23fe5278?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      src: "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg",
       items: [
         "Clocks",
         "Watches",
