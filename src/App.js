@@ -143,7 +143,7 @@ export default function App() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/50 z-10"></div>
           <img 
-            src="https://images.unsplash.com/photo-1586528116311-ad8ed7c80a71?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+            src="https://images.pexels.com/photos/906982/pexels-photo-906982.jpeg" 
             alt="Shipping Containers" 
             className="w-full h-full object-cover"
           />
